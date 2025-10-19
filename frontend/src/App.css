@@ -1,0 +1,45 @@
+.dot {
+  position: absolute;
+  display: block;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(158, 178, 253, 1) 0%,
+    rgba(80, 92, 255, 1) 100%
+  );
+  box-shadow: 0 0 20px rgba(80, 92, 255, 0.8);
+  transform: scale(1);
+  animation: pulse 2s infinite;
+}
+
+/* glowing animation */
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(255 , 255 , 255, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    /* box-shadow: 0 0 20px 10px rgba(80, 92, 255, 0); */
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+    /* box-shadow: 0 0 80px 30px rgba(80, 92, 255, 0.6); */
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+/* positions for 8 dots */
+.dot-1 { bottom: 10vw; right: 28vw; }
+.dot-2 { top: 18.03vw; right: 18.65vw; }
+.dot-3 { top: 22vw; right: 37.9vw; }
+.dot-4 { top: 29.2vw; right: 30.8vw; }
+.dot-5 { top: 25vw; right: 34vw; }
+.dot-6 { top: 12.5vw; right: 30vw; }
+.dot-7 { top: 25.2vw; right: 20vw; }
+.dot-8 { top: 15vw; right: 25vw; }
+
+
